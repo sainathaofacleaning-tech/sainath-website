@@ -1,0 +1,6 @@
+{
+  "name": "Sainath Cleaning Services",
+  "description": "Professional doorstep sofa, chair, mattress, carpet, curtain, car interior, and blind cleaning services in Ahmedabad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
